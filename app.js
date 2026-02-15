@@ -1,9 +1,9 @@
 // Data Anggota
 const membersData = [
-  { id: 1, name: 'Ahmad Fauzi', belt: 'Sabuk Hitam', class: 'XII IPA 1', joinDate: '2022-01-15', image: 'https://images.unsplash.com/photo-1566492031773-4f4e44671857?w=400&h=400&fit=crop' },
-  { id: 2, name: 'Siti Nurhaliza', belt: 'Sabuk Coklat', class: 'XI IPS 2', joinDate: '2022-06-20', image: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop' },
-  { id: 3, name: 'Budi Santoso', belt: 'Sabuk Hijau', class: 'X MIPA 3', joinDate: '2023-02-10', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop' },
-  { id: 4, name: 'Dewi Lestari', belt: 'Sabuk Merah', class: 'XI IPA 1', joinDate: '2023-08-05', image: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop' },
+  { id: 1, name: 'Robby Cahya Pratam', belt: 'Warga', class: 'Lulus Tahun 2025', description: 'Gogogo', image: 'https://images.unsplash.com/photo-1566492031773-4f4e44671857?w=400&h=400&fit=crop' },
+  { id: 2, name: 'Muhammad Fauzan', belt: 'Warga', class: 'Lulus Tahun 2026', description: 'Walawe', image: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop' },
+  { id: 3, name: 'Rizki Gilang Ramadhan', belt: 'Warga', class: 'Lulus Tahun 2024', description: 'Galah Galih Galuh', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop' },
+  { id: 4, name: 'Indri Isna Wati', belt: 'Warga', class: 'Lulus Tahun 2024', description: 'Anjay', image: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop' },
 ];
 
 const achievementsData = [
@@ -13,9 +13,9 @@ const achievementsData = [
 ];
 
 const eventsData = [
-  { id: 1, name: 'Latihan Rutin Mingguan', date: '2026-02-17', time: '15:00', location: 'Lapangan SMAN 13', description: 'Latihan teknik dasar dan sparring', image: 'https://images.unsplash.com/photo-1540518614846-7eded433c457?w=800&h=600&fit=crop' },
-  { id: 2, name: 'Ujian Kenaikan Sabuk', date: '2026-03-20', time: '08:00', location: 'Aula Sekolah', description: 'Ujian berkala untuk kenaikan tingkat sabuk', image: 'https://images.unsplash.com/photo-1555597408-26bc8e548a46?w=800&h=600&fit=crop' },
-  { id: 3, name: 'Workshop Teknik Lanjutan', date: '2026-02-25', time: '13:00', location: 'Dojo Pencak Silat', description: 'Pelatihan intensif dengan pelatih nasional', image: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&h=600&fit=crop' },
+  { id: 1, name: 'Latihan Rutin Mingguan', date: 'Senin', time: '16:00', location: 'Lapangan SMAN 13', description: 'Hanya untuk siswa yang sudah mendapatkan sabuk', image: 'https://images.unsplash.com/photo-1540518614846-7eded433c457?w=800&h=600&fit=crop' },
+  { id: 2, name: 'Latihan Rutin Mingguan', date: 'Rabu', time: '16:00', location: 'Lapangan SMAN 13', description: 'Latihan fisik yang wajib diikuti semua siswa', image: 'https://images.unsplash.com/photo-1555597408-26bc8e548a46?w=800&h=600&fit=crop' },
+  { id: 3, name: 'Latihan Rutin Mingguan', date: 'Sabtu', time: '14:00', location: 'Lapangan SMAN 13', description: 'Latihan prestasi yang wajib diikuti semua siswa', image: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&h=600&fit=crop' },
 ];
 
 class PencakSilatWebsite {
@@ -156,8 +156,8 @@ class PencakSilatWebsite {
           ${[
             { icon: '👥', value: '50+', label: 'Anggota Aktif', color: 'from-emerald-500 to-teal-500' },
             { icon: '🏆', value: '15+', label: 'Prestasi Diraih', color: 'from-amber-500 to-orange-500' },
-            { icon: '🎯', value: '9', label: 'Tahun Berdiri', color: 'from-blue-500 to-cyan-500' },
-            { icon: '⭐', value: '5', label: 'Pelatih Pro', color: 'from-purple-500 to-pink-500' },
+            { icon: '🎯', value: '2012', label: 'Tahun Berdiri', color: 'from-blue-500 to-cyan-500' },
+            { icon: '⭐', value: '6', label: 'Pelatih Aktif', color: 'from-purple-500 to-pink-500' },
           ].map(stat => `
             <div class="group relative overflow-hidden rounded-2xl bg-slate-900/50 backdrop-blur border border-emerald-500/20 p-6 hover:border-emerald-500/50 transition-all hover:scale-105">
               <div class="absolute inset-0 bg-gradient-to-br ${stat.color} opacity-0 group-hover:opacity-10 transition-opacity"></div>
@@ -417,4 +417,5 @@ class PencakSilatWebsite {
 
 document.addEventListener('DOMContentLoaded', () => {
   new PencakSilatWebsite();
+
 });
